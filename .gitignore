@@ -94,3 +94,18 @@ __screenshots__/
 # Database
 rpc_functions.sql
 Supabase Snippet List Public Schema Columns.csv"node_modules/" 
+
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# Local files
+.DS_Store
